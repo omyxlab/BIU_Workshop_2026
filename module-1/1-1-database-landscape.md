@@ -2,6 +2,8 @@
 
 # 1.1 The database landscape
 
+https://youtu.be/K-vq8HqgaOg
+
 ## Words to know first
 
 - **Database:** an organised collection of information that you can search.

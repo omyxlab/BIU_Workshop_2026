@@ -8,7 +8,10 @@
 
 **Venue:** Department of Biological Sciences, Benson Idahosa University, Benin-City, Nigeria
 
-**Workshop facilitators:** Dr. Chukwuemeka Nkere (Country Director, WAVE Research, NRCRI, Umudike) · Dr. A. O. Adediji (Head, Research Office, PAULESI, University of Ibadan) · Dr. O. A. Onile-ere (Team Lead, WAVE Research Covenant University Hub)
+**Workshop facilitators:**\
+Dr. Chukwuemeka Nkere (Country Director, WAVE Research, NRCRI, Umudike)\
+Dr. A. O. Adediji (Head, Research Office, PAULESI, University of Ibadan)\
+Dr. O. A. Onile-ere (Team Lead, WAVE Research Covenant University Hub)
 
 **Bioinformatics Workbook and training facilitated by** Dr. O. A. Onile-ere
 

@@ -2,6 +2,8 @@
 
 # 1.2 Hands-on: searching NCBI step by step
 
+https://www.youtube.com/watch?v=N6hfJaeZhcY
+
 **Goal:** find the ACMV DNA-A record `PZ360985.1`, read it, and download it.
 
 > **A note on names.** NCBI now files African cassava mosaic virus under the species name **Begomovirus manihotis** (taxonomy ID `10817`) following a txonomy update by ICTV. A search for "African cassava mosaic virus" returns records under both names. You will see both in this lesson. This is normal.
@@ -153,6 +155,8 @@ Now filter by length. A complete ACMV DNA-A is about 2.7 to 2.8 thousand bases, 
     **Why this matters:** the filter went from 124 to 123 records. It removed one record outside your length range. Filters change the **Search details** box too, so you can always see exactly what was applied.
 
 ## 1.2.4 Open a record and read its sections
+
+https://www.youtube.com/watch?v=nj8eN4CujBk
 
 17. Click the title of the first result, **Begomovirus manihotis isolate NRCRI_2022_R141A segment DNA A, complete sequence**.
 

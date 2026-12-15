@@ -2,6 +2,8 @@
 
 # 2.2 BLAST theory in plain language
 
+https://www.youtube.com/watch?v=CvBUVDN9q4s
+
 ## What BLAST does
 
 **BLAST** stands for **Basic Local Alignment Search Tool**. You give it one sequence, called the **query**. It searches a big database and returns the sequences most like yours. Each returned sequence is a **hit**. The database sequence is called the **subject**.

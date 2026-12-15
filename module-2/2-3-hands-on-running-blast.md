@@ -4,6 +4,8 @@
 
 *Hands-on.*
 
+https://www.youtube.com/watch?v=ePBacTSJzP4
+
 **Goal:** run blastn with your Day 1 sequence and read what comes back.
 
 1. Open your browser and go to `https://blast.ncbi.nlm.nih.gov/`.
@@ -134,6 +136,8 @@ Now look at a hit that is not identical.
 1. Is **Query Cover** high? 2. Is **Per. Ident** high? 3. Is the **E value** tiny? 4. Is the **Scientific Name** the organism you expect? 5. Does the alignment cover the part of the sequence you care about?
 
 The **Taxonomy** tab, **Distance tree of results** and **MSA viewer** links are also on the results page. We do not use them in this lesson.
+
+https://www.youtube.com/watch?v=HNBfLgTJhWU
 
 ## Troubleshooting: Module 2
 
